@@ -5,13 +5,13 @@
     "url": "https://github.com/alexender97288-del"
   },
   "metadata": {
-    "description": "Agent skills and Lemo-Opuscar film styles for 3D CGI narrative cinema and 9:16 2D bold-outlined mythological Shorts."
+    "description": "Agent skills and Lemo-Opuscar film styles for 3D CGI narrative cinema, 9:16 2D bold-outlined mythological Shorts, and Vedic Mysteries stitched-cutout Hindi katha videos."
   },
   "plugins": [
     {
       "name": "story-film-skills",
       "source": "./",
-      "description": "Two storytelling video skills: zack-3d-narrative (16:9 stylized-realistic 3D CGI narrative cinema) and pothi-myth-short (9:16 2D bold-outlined mythological Shorts)."
+      "description": "Three storytelling video skills: zack-3d-narrative (16:9 stylized-realistic 3D CGI), pothi-myth-short (9:16 2D bold-outlined mythological Shorts), and vedic-mysteries-katha (Vedic Mysteries 2D stitched-cutout Hindi katha producer)."
     }
   ]
 }

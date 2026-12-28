@@ -1,15 +1,16 @@
 # Story Film Skills
 
-Standalone **Antigravity & Claude Code agent skills** with full **Lemo-Opuscar `STYLE.md`** support, featuring two distinct storytelling video styles derived from modern YouTube narrative and mythological Shorts formats.
+Standalone **Antigravity & Claude Code agent skills** with full **Lemo-Opuscar `STYLE.md`** support, featuring three distinct storytelling video styles.
 
 ## Included Skills
 
-| Skill | Format | Visual Style | Inspiration (Grammar Only) |
+| Skill | Format | Visual Style | Inspiration / Channel |
 |---|---|---|---|
 | [`zack-3d-narrative`](./skills/zack-3d-narrative/SKILL.md) | **16:9** (`1920×1080`) + optional 9:16 explainer | Stylized-realistic **3D CGI narrative cinema** — warm-amber vs. cool-indigo lighting, glowing focal props, tight emotional close-ups, shallow DOF, twist-driven narrative | Zack D. Films (*It Grants One Wish, But There's A Catch*) |
-| [`pothi-myth-short`](./skills/pothi-myth-short/SKILL.md) | **9:16** (`1080×1920`) vertical Short | Bold-outlined **2D vector/cartoon mythological Shorts** — chibi proportions, crimson-and-gold radial sunbursts, ornate scalloped frame, dark-silhouette neon-orange slash cuts, top hook ribbon banner, two-tone white+gold captions, scripture-cited narration | PothiPixel (*प्रह्लाद जी ने भगवान पर गदा क्यों चलाई?*) |
+| [`pothi-myth-short`](./skills/pothi-myth-short/SKILL.md) | **9:16** (`1080×1920`) vertical Short | Bold-outlined **2D vector/cartoon mythological Shorts** — chibi proportions, crimson-and-gold radial sunbursts, ornate scalloped frame, dark-silhouette neon-orange slash cuts, top hook ribbon banner, two-tone white+gold captions | PothiPixel (*प्रह्लाद जी ने भगवान पर गदा क्यों चलाई?*) |
+| [`vedic-mysteries-katha`](./skills/vedic-mysteries-katha/SKILL.md) | **9:16** (`1080×1920`, 60–75 s) + optional 16:9 long katha | Flat **2D paper-cutout / stitched-patchwork chibi cartoon** — dashed white stitch outlines, felt-appliqué look, ElevenLabs Neel (`eleven_v4`) narration, stitched Hinglish top banners, mid-story `GUDH RAHASYA` beats, word-by-word enlarged karaoke subtitles | **Vedic mysteries** (`@Vedicmystrieshindu`) |
 
-> **Originality note:** Each skill codifies lighting, framing, color logic, pacing, and narrative structure only — never copying copyrighted characters, channel watermarks, logos, scripts, or audio.
+> **Originality note:** Reference-inspired skills codify lighting, framing, color logic, pacing, and narrative structure only — never copying copyrighted characters, channel watermarks, logos, scripts, or audio.
 
 ---
 
@@ -29,14 +30,21 @@ story-film-skills/
 │   │   │   └── beat-templates.md   # 5-act short film & 10-beat explainer recipes
 │   │   └── scripts/
 │   │       └── scaffold_project.py # Scaffolds TREATMENT.md, shots.json, Three.js scene, build.sh
-│   └── pothi-myth-short/
-│       ├── SKILL.md
+│   ├── pothi-myth-short/
+│   │   ├── SKILL.md
+│   │   ├── references/
+│   │   │   ├── STYLE.md            # Full 11-section Lemo-Opuscar Style Prompt (1080×1920)
+│   │   │   ├── style.json          # Lemo-Opuscar metadata manifest
+│   │   │   └── script-formula.md   # 6-beat mythological arc, caption rules & citations
+│   │   └── scripts/
+│   │       └── scaffold_project.py # Scaffolds TREATMENT.md, script.json, ASS captions, Canvas 2D stage, build.sh
+│   └── vedic-mysteries-katha/
+│       ├── SKILL.md                # Full Vedic Mysteries (@Vedicmystrieshindu) producer skill & story bank
 │       ├── references/
-│       │   ├── STYLE.md            # Full 11-section Lemo-Opuscar Style Prompt (1080×1920)
-│       │   ├── style.json          # Lemo-Opuscar metadata manifest
-│       │   └── script-formula.md   # 6-beat mythological arc, caption rules & citations
+│       │   ├── STYLE.md            # Full 11-section Lemo-Opuscar stitched-cutout Style Prompt
+│       │   └── style.json          # Lemo-Opuscar metadata manifest
 │       └── scripts/
-│           └── scaffold_project.py # Scaffolds TREATMENT.md, script.json, ASS captions, Canvas 2D stage, build.sh
+│           └── scaffold_project.py # Scaffolds stitched-cutout stage, word-by-word karaoke ASS, Neel TTS helper, build.sh
 └── scripts/
     └── install.sh                  # Installs into Antigravity, Claude Code & ~/lemo-my-styles/
 ```
@@ -58,7 +66,7 @@ Or install selectively:
 ```bash
 ./scripts/install.sh --antigravity   # Copies skills into ~/.gemini/config/skills/
 ./scripts/install.sh --claude        # Copies skills into ~/.claude/skills/
-./scripts/install.sh --lemo          # Registers both styles in ~/lemo-my-styles/
+./scripts/install.sh --lemo          # Registers all three styles in ~/lemo-my-styles/
 ```
 
 ### Claude Code Plugin Marketplace
@@ -70,7 +78,7 @@ Or install selectively:
 
 ### Antigravity Workspace Use
 
-Copy `skills/zack-3d-narrative` and `skills/pothi-myth-short` into `.agents/skills/` inside any project workspace, or run `./scripts/install.sh --antigravity` to install them globally.
+Copy the skill folders from `skills/` into `.agents/skills/` inside any project workspace, or run `./scripts/install.sh --antigravity` to install them globally.
 
 ---
 
@@ -102,11 +110,28 @@ python3 films/prahlad-bhakti/generate_ass_captions.py \
   films/prahlad-bhakti/captions.ass
 ```
 
-### 3. Use Inside Lemo-Opuscar
+### 3. Scaffold a Vedic Mysteries Hindi Katha Short (`vedic-mysteries-katha`)
 
-After running `./scripts/install.sh --lemo`, both styles appear automatically in `~/lemo-my-styles/README.md` and can be invoked by name in [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar):
+```bash
+python3 skills/vedic-mysteries-katha/scripts/scaffold_project.py garud-amrit \
+  --title "Garud Amrit Le Gaya" \
+  --hook-banner "AMRIT CHHEEN LIYA?!" \
+  --source "Mahabharata, Adi Parva" \
+  --mode short \
+  --out ./episodes
+
+# Generate word-by-word enlarged Hinglish karaoke subtitles (.ass)
+python3 episodes/garud-amrit/generate_karaoke_ass.py \
+  episodes/garud-amrit/script.json \
+  episodes/garud-amrit/karaoke.ass
+```
+
+### 4. Use Inside Lemo-Opuscar
+
+After running `./scripts/install.sh --lemo`, all three styles appear automatically in `~/lemo-my-styles/README.md` and can be invoked by name in [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar):
 - `"Make a film in my Zack 3D Narrative style about ..."`
 - `"Make a film in my Pothi Myth Short style about ..."`
+- `"Make a film in my Vedic Mysteries Cutout style about ..."`
 
 ## License
 
