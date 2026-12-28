@@ -30,7 +30,7 @@ Not 3D CGI (`zack-3d-narrative`), not thick black-inked vector anime (`pothi-myt
 - **Bold, joyful devotional flat colours:** Saffron-amber (`#F59E0B`), vermilion-crimson (`#DC2626`), royal indigo (`#1E1B4B` / `#312E81`), peacock teal (`#0D9488`), forest ashram emerald (`#15803D`), sacred gold (`#FACC15`), and warm parchment cream (`#FEF3C7`).
 - **Scene-mood gradient backdrops:**
   - *Hook / Miracle:* Rich saffron-to-crimson or deep cosmic indigo-to-gold gradient with bright sunburst rays.
-  - *Ashram / Comedy beat:* Warm sky-blue / sunlit emerald forest-ashram gradient.
+  - *Ashram / Devotional beat:* Warm sky-blue / sunlit emerald forest-ashram gradient.
   - *GUDH RAHASYA beat:* Deep mystical indigo/violet (`#1E1B4B` → `#4C1D95`) with glowing golden dashed halo rings and soft stars so the viewer instantly recognises an inner-meaning insight.
 - **High-contrast stitched banners & captions:** Deep crimson, royal navy, or golden-ochre stitched cloth patches at top with bold cream-white text; bottom karaoke text in pure white (`#FFFFFF`) with active spoken keyword switching to glowing yellow-orange (`#FFB800` / `#FFD43B`) and scaling up (`~118%`) over a thick dark outline (`#1A0D0A`).
 
@@ -45,20 +45,20 @@ All licence-free (OFL):
 
 ## 5. Motion quality
 
-- **Snappy paper-cutout animation (`30 fps`).**
-- **Fast visual pacing:** Change scenes or camera beats every **`2–4 seconds`**, with exactly one clear narrative beat and one matching top stitched banner per scene.
-- **Chibi cutout acting:** Bouncy spring entrances (`scale 0.85 → 1.06 → 1.0` over `180 ms`), subtle rocking/breathing tilt (`±2°`), wide-eyed shock pops (`1.12×` head pop + tiny sweat-drop or star burst on comedy beats), and clean pose swaps.
+- **Snappy paper-cutout animation (`30 fps`, or `24 fps` for 16:9 long kathas).**
+- **Fast visual pacing:** Change scenes or camera beats every **`2–4 seconds`** in Shorts (and keep regular visual/chapter movement in long kathas), with one clear narrative beat and a matching top stitched banner per scene.
+- **Chibi cutout acting:** Smooth gentle spring entrances (`scale 0.88 → 1.03 → 1.0`), subtle breathing/drift motion, solemn wide-eyed awe or emotional reverence (no slapstick or goofy comedy expressions).
 - **Background motion:** Slowly rotating sunburst rays (`4–6°/s`), rotating dashed circular halos (`10°/s`), drifting stitched clouds, and twinkling stars.
 
 ## 6. Camera grammar
 
-Flat 2D layered cutout camera (`1080×1920` default; `1920×1080` only for requested 9–12 min long kathas).
+Flat 2D layered cutout camera (`1080×1920` default; `1920×1080` for 9–12 min long kathas with chapters).
 
 | Move | What it expresses | Can serve |
 |---|---|---|
 | Instant curiosity tableau (0–2 s) | impossible mystery hook | opening shock question matching the top stitched banner |
 | Rapid scene cut (every 2–4 s) | brisk storytelling momentum | rewinding and stepping through events with zero drag |
-| Chibi expression punch-in (`1.0× → 1.2×`) | light comedy or astonishment | proud character reacting; Narad Ji one-liner; sudden twist |
+| Chibi expression punch-in (`1.0× → 1.2×`) | astonishment, realization, or resolve | a proud scholar humbled; a sage speaking truth; sudden turn |
 | Mystical zoom into dashed halo | inner philosophical insight | mid-story `GUDH RAHASYA` symbolic explanation |
 | Opening-hook callback frame | satisfying narrative closure | returning to beat 1 now fully explained before subscribe CTA |
 
@@ -67,9 +67,9 @@ Flat 2D layered cutout camera (`1080×1920` default; `1920×1080` only for reque
 ## 7. Sound palette
 
 - **Narrator (locked):** Deep, dramatic Hindi male voice — ElevenLabs **"Neel"** (`voice_id: U0iRLfcgFCmC8EFrLXl6`, model `eleven_v4`) whenever ElevenLabs is connected; otherwise the deepest dramatic Hindi male narrator voice available (disclosed in one line on delivery).
-- **Character dialogue:** Distinct supporting character voices allowed for brief humorous or dramatic lines; main narration is always Neel.
+- **Character dialogue:** Distinct supporting character voices allowed for brief dramatic lines; main narration is always Neel.
 - **Underscore:** Light devotional *veena* and *bansuri* music sitting cleanly beneath narration (`-14` to `-16 dB` under voice), gently warming during `GUDH RAHASYA` and `Seekh` moments.
-- **Foley & accents:** Soft paper-pop whooshes on scene cuts, subtle cartoon *boing/ding* only on light situational comedy (never on deities or Maa Dhumavati), gentle temple bell chime when the `"GUDH RAHASYA"` banner drops in.
+- **Foley & accents:** Soft paper-pop whooshes on scene cuts, gentle temple bell chime when the `"GUDH RAHASYA"` banner or a chapter header drops in. No cartoon boings or comedy SFX.
 - **Mix:** Crisp, loud narration above music; master to `-14 LUFS`, true peak `≤ -1.0 dBTP`.
 
 ## 8. Native moves
@@ -77,14 +77,14 @@ Flat 2D layered cutout camera (`1080×1920` default; `1920×1080` only for reque
 - **Stitched banner drop-in.** A felt ribbon with dashed white border springs down at the top of the frame with a Hinglish Roman hook (`"GAYAB!"`, `"SHRAAP?!"`) synced to a crisp cutout scene switch. *Fits content like:* every major beat transition; shocking twists; chapter headers in long kathas.
 - **Mid-story `GUDH RAHASYA` pause.** Background shifts to deep mystical indigo with glowing dashed halo rings and a compact `"GUDH RAHASYA"` stitched banner while Neel explains the inner symbolic meaning (mind, ego, karma, kundalini) before cutting back into the action. *Fits content like:* symbolic weapons or curses; demons representing ego/desire; divine tests of detachment.
 - **Scripture book citation pop.** A stitched cutout open book springs into the corner showing the authentic text name (`"Mahabharata, Adi Parva"`) as the narrator cites tradition. *Fits content like:* establishing credibility on lesser-known Puranic or Upanishadic tales.
-- **Hook-to-payoff loop.** Final scene revisits the exact opening mystery frame, now illuminated with understanding, flowing seamlessly into `"Roz aisi hi katha ke liye subscribe kar lo!"` and an A/B comment card. *Fits content like:* every Vedic Mysteries Short.
+- **Hook-to-payoff loop.** Final scene revisits the exact opening mystery frame, now illuminated with understanding, flowing seamlessly into `"Roz aisi hi katha ke liye subscribe kar lo!"` and an A/B comment card. *Fits content like:* every Vedic Mysteries video.
 
 ## 9. Pitfalls of the medium
 
 - **Weak first 2 seconds:** Any channel intro, logo sting, or slow build kills retention (65–74% swipe-away). Start immediately on frame 1 with the impossible curiosity hook + matching banner.
 - **Losing the stitch craft:** Plain flat shapes without dashed white stitch outlines and layered cutout shadows lose the signature felt-appliqué charm.
-- **Saving `GUDH RAHASYA` only for the end:** Always weave at least one `"GUDH RAHASYA"` symbolic beat *between* story scenes.
-- **Inappropriate comedy:** Keep comedy strictly on situations and proud characters; never mock any deity and never attach any comic line to Maa Dhumavati.
+- **Saving `GUDH RAHASYA` only for the end:** Always weave `"GUDH RAHASYA"` symbolic beats *between* story scenes.
+- **Adding comedy or jokes:** Keep the tone completely serious, reverent, and devotional — never insert jokes, slapstick, or comic sound effects.
 - **Invented verses or watermarks:** Never fabricate Sanskrit shlokas, never burn in a channel watermark, and never burn video titles or descriptions into the picture.
 
 ## 10. Engine
@@ -93,8 +93,8 @@ Reusable starter engine in `scripts/scaffold_project.py` (generates `TREATMENT.m
 
 ## 11. Variation space
 
-The producer selects the scripture story (defaulting to the next unused item in the Story Bank), character cast and cutout costumes, forest-ashram / celestial / palace cutout sets, light comedy beats, `GUDH RAHASYA` symbolic reflections, and the final A/B audience question.
+The producer selects the scripture story (defaulting to the next unused item in the Story Bank), character cast and cutout costumes, forest-ashram / celestial / palace cutout sets, `GUDH RAHASYA` symbolic reflections, and the final A/B audience question.
 
-- **Three structures:** a 65-second Short opening on a seemingly impossible theft/boon and rewinding through 18–22 rapid cutout beats; a 70-second riddle duel (like Nachiketa vs. Yamraj) interleaving two mid-story `GUDH RAHASYA` insight cards; a 10-minute 16:9 chaptered long katha weaving full scriptural context with 4–6 light situational comedy moments.
+- **Three structures:** a 65-second Short opening on a seemingly impossible feat and rewinding through 18–22 rapid cutout beats; a 70-second philosophical duel interleaving two mid-story `GUDH RAHASYA` insight cards; a 10-minute 16:9 chaptered long katha weaving full scriptural context with serene devotional depth.
 - **Three openings:** mid-action freeze on an impossible feat (`"Ek pakshi devtaon se Amrit chheen le gaya?!"`); dramatic confrontation against a colossal opponent (`"16 saal ke ladke ko lene Yamraj aaye..."`); shocking vow or sacrifice framed inside a glowing stitched halo.
-- **Three endings:** warm callback to the opening tableau now fully decoded; serene forest-ashram sunset `Seekh` beat before the A/B card; upbeat Narad Ji / narrator wrap leading directly into `"Roz aisi hi katha ke liye subscribe kar lo!"` + `"Sirf A ya B likh do!"`.
+- **Three endings:** warm callback to the opening tableau now fully decoded; serene forest-ashram sunset `Seekh` beat before the A/B card; reverent narrator wrap leading directly into `"Roz aisi hi katha ke liye subscribe kar lo!"` + `"Sirf A ya B likh do!"`.

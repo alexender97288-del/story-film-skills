@@ -19,8 +19,7 @@ from textwrap import dedent
 
 
 def build_treatment(title: str, slug: str, hook_banner: str, source: str, mode: str) -> str:
-    fmt = "1080x1920 (9:16 Short, 60-75s)" if mode == "short" else "1920x1080 (16:9 Long Katha, 9-12 min)"
-    comedy_count = "2-3 light beats" if mode == "short" else "4-6 light beats"
+    fmt = "1080x1920 (9:16 Short, 60-75s)" if mode == "short" else "1920x1080 (16:9 Long Katha, 9-12 min with chapters)"
     return dedent(
         f"""\
         # Treatment: {title}
@@ -32,20 +31,19 @@ def build_treatment(title: str, slug: str, hook_banner: str, source: str, mode: 
         - **Opening Hook Banner:** `{hook_banner}`
         - **Narrator Voice:** ElevenLabs **Neel** (`U0iRLfcgFCmC8EFrLXl6`, `eleven_v4`)
 
-        ## Locked 6-Step Script Plan
+        ## Locked Script Plan (Serious, Reverent Devotional Tone — NO Comedy)
         1. **Hook (0-2 s):** Shocking curiosity question stating the ending mystery first, matching `{hook_banner}`. Zero intro, zero channel name.
-        2. **Rewind (2-45 s):** Scene-by-scene storytelling (`2-4 s` per beat, each with its own stitched Hinglish Roman CAPS top banner).
-        3. **Comedy Jist ({comedy_count}):** Light situational humor, exaggerated chibi expressions, Narad Ji / side-character one-liners on proud characters learning a lesson. **NEVER mock gods. NEVER any comedy line about Maa Dhumavati.**
-        4. **GUDH RAHASYA (woven between scenes):** Small `"GUDH RAHASYA"` stitched banner mid-story explaining inner/symbolic meaning (mind, ego, karma, kundalini) in simple Hinglish as traditional interpretation.
-        5. **Seekh:** Crisp one-line life lesson.
-        6. **End Callback + CTA:** Return to opening hook scene now explained -> exact subscribe line: `"Roz aisi hi katha ke liye subscribe kar lo!"` -> A/B comment question answerable in one letter (`"Sirf A ya B likh do!"`).
+        2. **Rewind:** Scene-by-scene storytelling (with clear chapters in 16:9 long kathas; every beat carries a stitched Hinglish Roman CAPS top banner). Keep tone serious, gripping, and devotional — **NO comedy or jokes**.
+        3. **GUDH RAHASYA (woven between scenes):** Small `"GUDH RAHASYA"` stitched banner mid-story explaining inner/symbolic meaning (mind, ego, karma, kundalini) in simple Hinglish as traditional interpretation.
+        4. **Seekh:** Crisp one-line life lesson.
+        5. **End Callback + CTA:** Return to opening hook scene now explained -> exact subscribe line: `"Roz aisi hi katha ke liye subscribe kar lo!"` -> A/B comment question answerable in one letter (`"Sirf A ya B likh do!"`).
 
         ## Delivery Checklist
         - [ ] Hook in first 2 seconds, stitched banner matches hook
         - [ ] Neel narration (Hindi), loud and clear above light veena/bansuri music
         - [ ] Flat 2D paper-cutout / stitched-patchwork felt-applique chibi style (dashed white stitch outlines)
         - [ ] Word-by-word Hinglish karaoke subtitles (white, active keyword yellow/orange & enlarged)
-        - [ ] Comedy jist present; zero mockery of deities; nothing comic about Maa Dhumavati
+        - [ ] Serious, reverent devotional tone throughout (no comedy)
         - [ ] GUDH RAHASYA beat(s) woven between scenes
         - [ ] Seekh + `"Roz aisi hi katha ke liye subscribe kar lo!"` + A/B question at end
         - [ ] Faithful to `{source}`; no watermark; no title/description text burned in

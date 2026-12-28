@@ -9,7 +9,7 @@ set -euo pipefail
 #   ./scripts/install.sh --lemo
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-SKILLS=("zack-3d-narrative" "pothi-myth-short" "vedic-mysteries-katha")
+SKILLS=("zack-3d-narrative" "pothi-myth-short" "vedic-mysteries-katha" "epic-myth-chronicle")
 
 DO_AGY=0
 DO_CLAUDE=0
@@ -80,7 +80,9 @@ EOF
       elif [ "$s" = "pothi-myth-short" ]; then
         echo "| Pothi Myth Short | 神话竖屏手绘短片 | \`pothi-myth-short\` | \`midcentury-toon\` | Vertical 9:16 bold-outlined 2D cartoon mythological Short with crimson-gold sunburst, ornate border, silhouette slashes, and two-tone captions. |" >> "$README"
       elif [ "$s" = "vedic-mysteries-katha" ]; then
-        echo "| Vedic Mysteries Cutout | 吠陀神话拼布剪纸 | \`vedic-mysteries-katha\` | \`comic-history\` | Flat 2D paper-cutout stitched-patchwork chibi Hindi katha Short with dashed white stitches, stitched Hinglish top banners, GUDH RAHASYA beats, and word-by-word karaoke subtitles. |" >> "$README"
+        echo "| Vedic Mysteries Cutout | 吠陀神话拼布剪纸 | \`vedic-mysteries-katha\` | \`comic-history\` | Flat 2D paper-cutout stitched-patchwork chibi Hindi katha with dashed white stitches, stitched Hinglish top banners, GUDH RAHASYA beats, and word-by-word karaoke subtitles. |" >> "$README"
+      elif [ "$s" = "epic-myth-chronicle" ]; then
+        echo "| Epic Myth Chronicle | 史诗神话纪事短片 | \`epic-myth-chronicle\` | \`midcentury-toon\` | Vertical 9:16 stylized 2D vector mythological chronicle with paper grain, 3-tier yellow/white hook titles, parting-cloud vector maps, and 1-2 word alternating captions. |" >> "$README"
       fi
     fi
     echo "[Lemo-Opuscar] Registered ${s} -> ${TARGET}"
