@@ -1,0 +1,11 @@
+{
+  "name": "story-film-skills",
+  "version": "1.0.0",
+  "description": "Agent skills and Lemo-Opuscar film styles for 3D CGI narrative cinema (zack-3d-narrative) and 9:16 2D bold-outlined mythological Shorts (pothi-myth-short).",
+  "author": {
+    "name": "alexender97288-del",
+    "url": "https://github.com/alexender97288-del"
+  },
+  "repository": "https://github.com/alexender97288-del/story-film-skills",
+  "license": "MIT"
+}

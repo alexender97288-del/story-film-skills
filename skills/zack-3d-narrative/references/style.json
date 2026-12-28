@@ -1,0 +1,13 @@
+{
+  "slug": "zack-3d-narrative",
+  "en": "Zack 3D Narrative",
+  "cn": "3D 叙事短片",
+  "based_on": "lowpoly-island",
+  "borrows": [
+    "glass-product"
+  ],
+  "size": "1920x1080",
+  "created": "2026-12-27",
+  "line": "Stylized-realistic 3D CGI narrative cinema with warm-vs-cool lighting, tight emotional close-ups, glowing focal props, and twist-driven storytelling.",
+  "line_cn": "风格化写实 3D CGI 叙事短片：冷暖戏剧光影、情绪特写、发光关键道具与反转叙事。"
+}
